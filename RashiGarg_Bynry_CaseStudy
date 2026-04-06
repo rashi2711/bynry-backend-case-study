@@ -1,0 +1,47 @@
+# Bynry Backend Case Study – Rashi Garg
+
+## Overview
+This repository contains my solution for the Bynry Backend Engineering Intern case study.  
+While working on this, I focused on how the system would behave in a real production environment, not just on making the code run.
+
+---
+
+## What I Covered
+- Code review and debugging (identified issues and improved reliability)
+- Database design for a scalable B2B SaaS system
+- API implementation for low-stock alerts
+- Edge cases and performance considerations
+
+---
+
+## Tech Stack
+- Python (Flask)
+- SQLAlchemy
+- PostgreSQL (for schema design)
+- REST APIs
+
+---
+
+## Key Highlights
+- Fixed data consistency issues using proper transaction handling
+- Designed a multi-tenant database structure (company-based separation)
+- Built a low-stock alert system based on actual sales activity
+- Considered scalability with indexing and future optimizations
+
+---
+
+## Case Study Solution
+View the complete solution here:  
+https://docs.google.com/document/d/1eH9M3NMCMpwO2-NLvV6lFHDLtN5mxHc5e1RkYgIxSZw/edit?usp=sharing
+
+---
+
+## Notes
+Some assumptions were made due to incomplete requirements, and they are clearly mentioned in the solution.  
+The focus was on practical backend thinking and real-world scenarios.
+
+---
+
+## Author
+Rashi Garg  
+Backend Engineering Intern Applicant
